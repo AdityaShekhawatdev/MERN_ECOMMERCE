@@ -4,11 +4,11 @@ import SignUp from './pages/SignUp'
 
 const App = () => {
   return (
-    <>
+    <div className='bg-gray-900 h-screen w-full'>
     <Routes>
       <Route path="/signup" element={<SignUp/>}/>
     </Routes>
-    </>
+    </div>
   )
 }
 
